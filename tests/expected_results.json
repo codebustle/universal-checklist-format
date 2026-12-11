@@ -1,0 +1,333 @@
+[
+  {
+    "path": "examples/simple.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/advanced.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/sectioned.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/multilingual.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/in-progress.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/completed.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/not-applicable.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "examples/extensions.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "tests/valid/all-not-applicable.checklist",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "tests/invalid/wrong-format.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_FORMAT"
+    ]
+  },
+  {
+    "path": "tests/invalid/unsupported-version.checklist",
+    "valid": false,
+    "errors": [
+      "UNSUPPORTED_VERSION"
+    ]
+  },
+  {
+    "path": "tests/invalid/numeric-version.checklist",
+    "valid": false,
+    "errors": [
+      "UNSUPPORTED_VERSION"
+    ]
+  },
+  {
+    "path": "tests/invalid/missing-title.checklist",
+    "valid": false,
+    "errors": [
+      "MISSING_REQUIRED_FIELD"
+    ]
+  },
+  {
+    "path": "tests/invalid/unknown-root.checklist",
+    "valid": false,
+    "errors": [
+      "UNKNOWN_PROPERTY"
+    ]
+  },
+  {
+    "path": "tests/invalid/unknown-item.checklist",
+    "valid": false,
+    "errors": [
+      "UNKNOWN_PROPERTY"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-priority.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_PRIORITY"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-uuid.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_UUID"
+    ]
+  },
+  {
+    "path": "tests/invalid/empty-items.checklist",
+    "valid": false,
+    "errors": [
+      "SCHEMA_VALIDATION_FAILED"
+    ]
+  },
+  {
+    "path": "tests/invalid/template-with-run.checklist",
+    "valid": false,
+    "errors": [
+      "SCHEMA_VALIDATION_FAILED"
+    ]
+  },
+  {
+    "path": "tests/invalid/missing-run.checklist",
+    "valid": false,
+    "errors": [
+      "MISSING_REQUIRED_FIELD"
+    ]
+  },
+  {
+    "path": "tests/invalid/null-optional.checklist",
+    "valid": false,
+    "errors": [
+      "SCHEMA_VALIDATION_FAILED"
+    ]
+  },
+  {
+    "path": "tests/invalid/duplicate-item.checklist",
+    "valid": false,
+    "errors": [
+      "DUPLICATE_ITEM_ID"
+    ]
+  },
+  {
+    "path": "tests/invalid/duplicate-section.checklist",
+    "valid": false,
+    "errors": [
+      "DUPLICATE_SECTION_ID"
+    ]
+  },
+  {
+    "path": "tests/invalid/unknown-section.checklist",
+    "valid": false,
+    "errors": [
+      "UNKNOWN_SECTION_REFERENCE"
+    ]
+  },
+  {
+    "path": "tests/invalid/unknown-state.checklist",
+    "valid": false,
+    "errors": [
+      "UNKNOWN_ITEM_REFERENCE"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-status.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_STATUS"
+    ]
+  },
+  {
+    "path": "tests/invalid/na-permission.checklist",
+    "valid": false,
+    "errors": [
+      "NA_NOT_ALLOWED"
+    ]
+  },
+  {
+    "path": "tests/invalid/na-reason.checklist",
+    "valid": false,
+    "errors": [
+      "NA_REASON_REQUIRED"
+    ]
+  },
+  {
+    "path": "tests/invalid/completion-required.checklist",
+    "valid": false,
+    "errors": [
+      "COMPLETION_TIMESTAMP_REQUIRED"
+    ]
+  },
+  {
+    "path": "tests/invalid/pending-completion.checklist",
+    "valid": false,
+    "errors": [
+      "SCHEMA_VALIDATION_FAILED"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-calendar.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_TIMESTAMP"
+    ]
+  },
+  {
+    "path": "tests/invalid/missing-timezone.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_TIMESTAMP"
+    ]
+  },
+  {
+    "path": "tests/invalid/inconsistent-time.checklist",
+    "valid": false,
+    "errors": [
+      "INCONSISTENT_TIMESTAMP"
+    ]
+  },
+  {
+    "path": "tests/invalid/bad-url.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_REFERENCE_URL"
+    ]
+  },
+  {
+    "path": "tests/invalid/credential-url.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_REFERENCE_URL"
+    ]
+  },
+  {
+    "path": "tests/invalid/namespace.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_EXTENSION_NAMESPACE"
+    ]
+  },
+  {
+    "path": "tests/invalid/unsafe-integer.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_EXTENSION_VALUE"
+    ]
+  },
+  {
+    "path": "tests/invalid/blank-title.checklist",
+    "valid": false,
+    "errors": [
+      "BLANK_TEXT"
+    ]
+  },
+  {
+    "path": "tests/invalid/newline-identifier.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_IDENTIFIER"
+    ]
+  },
+  {
+    "path": "tests/invalid/bad-language.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_LANGUAGE"
+    ]
+  },
+  {
+    "path": "tests/invalid/bad-icon.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_ICON"
+    ]
+  },
+  {
+    "path": "tests/invalid/duplicate-root.checklist",
+    "valid": false,
+    "errors": [
+      "DUPLICATE_JSON_KEY"
+    ]
+  },
+  {
+    "path": "tests/invalid/duplicate-nested.checklist",
+    "valid": false,
+    "errors": [
+      "DUPLICATE_JSON_KEY"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-json.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_JSON"
+    ]
+  },
+  {
+    "path": "tests/invalid/nonstandard-constant.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_JSON"
+    ]
+  },
+  {
+    "path": "tests/invalid/surrogate.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_UNICODE"
+    ]
+  },
+  {
+    "path": "tests/invalid/trailing-content.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_JSON"
+    ]
+  },
+  {
+    "path": "tests/invalid/bom.checklist",
+    "valid": false,
+    "errors": [
+      "INVALID_ENCODING"
+    ]
+  },
+  {
+    "path": "tests/invalid/invalid-utf8.base64",
+    "encoding": "base64",
+    "valid": false,
+    "errors": [
+      "INVALID_ENCODING"
+    ]
+  },
+  {
+    "path": "tests/valid/fully-populated-template.checklist",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "run",
+  "id": "4bc4184f-5974-45ab-9c90-324623ad81a0",
+  "title": "Equipment Inspection",
+  "items": [
+    {
+      "id": "guard",
+      "title": "Check that the protective guard is secure",
+      "instructions": "Inspect from a safe position.\nDo not remove the guard while equipment is energized.",
+      "references": [
+        {
+          "label": "Applicable equipment operating manual"
+        },
+        {
+          "label": "Example documentation placeholder",
+          "url": "https://example.org/manual"
+        }
+      ],
+      "priority": "critical",
+      "warning": "Do not operate equipment with a missing or damaged guard."
+    },
+    {
+      "id": "cable",
+      "title": "Inspect the power cable",
+      "instructions": "Look for exposed conductors and damaged insulation.",
+      "priority": "high"
+    },
+    {
+      "id": "battery",
+      "title": "Check the spare battery condition",
+      "allowNotApplicable": true
+    }
+  ],
+  "description": "Record a visual inspection before use. Follow the applicable operating procedure.",
+  "category": "Equipment",
+  "language": "en",
+  "icon": "clipboard-check",
+  "author": "Example inspection team",
+  "tags": [
+    "equipment",
+    "pre-use"
+  ],
+  "warning": "Isolate equipment before any inspection requiring access to hazardous parts.",
+  "run": {
+    "id": "a07a3228-9857-42de-a3f3-35ea6e573777",
+    "startedAt": "2026-12-02T08:00:00Z",
+    "updatedAt": "2026-12-02T09:00:00Z",
+    "states": {
+      "guard": {
+        "status": "pending",
+        "completedAt": "2026-12-02T08:30:00Z",
+        "notes": "Guard inspected from outside the enclosure."
+      },
+      "cable": {
+        "status": "pending",
+        "notes": "Continue after isolation."
+      }
+    }
+  }
+}

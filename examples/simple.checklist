@@ -1,0 +1,21 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "template",
+  "id": "4bc4184f-5974-45ab-9c90-324623ad81a0",
+  "title": "Shopping List",
+  "items": [
+    {
+      "id": "milk",
+      "title": "Milk"
+    },
+    {
+      "id": "bread",
+      "title": "Bread"
+    },
+    {
+      "id": "eggs",
+      "title": "Eggs"
+    }
+  ]
+}

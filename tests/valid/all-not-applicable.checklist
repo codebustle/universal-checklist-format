@@ -1,0 +1,43 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "run",
+  "id": "4bc4184f-5974-45ab-9c90-324623ad81a0",
+  "title": "Shopping List",
+  "items": [
+    {
+      "id": "milk",
+      "title": "Milk",
+      "allowNotApplicable": true
+    },
+    {
+      "id": "bread",
+      "title": "Bread",
+      "allowNotApplicable": true
+    },
+    {
+      "id": "eggs",
+      "title": "Eggs",
+      "allowNotApplicable": true
+    }
+  ],
+  "run": {
+    "id": "571279ad-f367-4c90-a0a9-57e9708a289a",
+    "startedAt": "2026-12-02T08:00:00Z",
+    "updatedAt": "2026-12-02T09:00:00Z",
+    "states": {
+      "milk": {
+        "status": "not_applicable",
+        "notApplicableReason": "Demonstration of an inapplicable checklist."
+      },
+      "bread": {
+        "status": "not_applicable",
+        "notApplicableReason": "Demonstration of an inapplicable checklist."
+      },
+      "eggs": {
+        "status": "not_applicable",
+        "notApplicableReason": "Demonstration of an inapplicable checklist."
+      }
+    }
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "scope": "Material-specific licensing for original project material included in this distribution; subject to applicable third-party rights",
+  "copyright": "Copyright (c) 2026 Codebustle",
+  "attribution": "https://github.com/codebustle",
+  "status": "Licensing inventory; no release status or date designated",
+  "full_texts": {
+    "MIT": "LICENSES/MIT.txt",
+    "CC-BY-4.0": "LICENSES/CC-BY-4.0.txt"
+  },
+  "counts": {
+    "MIT": 79,
+    "CC-BY-4.0": 30,
+    "canonical-license-text": 2
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": ".gitignore",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "CHANGELOG.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "LICENSE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "material_license": "canonical-license-text",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "material_license": "canonical-license-text",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "LICENSING.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "README.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "SECURITY.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "ai/AI_GENERATION_GUIDE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "ai/EXAMPLE_REQUESTS.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "ai/GENERATION_PROMPT.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-001-JSON.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-002-TEMPLATE-AND-RUN.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-003-PRESENTATION-INDEPENDENCE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-004-ATTACHMENT-STRATEGY.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-005-VERSIONING.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-006-VALIDATION-PROFILES.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-007-EXTENSIONS-AND-PROGRESS.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "decisions/ADR-008-BOUNDED-DIAGNOSTICS.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "examples/README.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "examples/advanced.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/completed.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/extensions.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/in-progress.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/multilingual.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/not-applicable.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/sectioned.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "examples/simple.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "integration/IMPLEMENTATION_GUIDE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "integration/IMPORT_EXPORT_GUIDE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "integration/IOS_INTEGRATION_GUIDE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "pyproject.toml",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "reports/LICENSING_SCOPE.json",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "reports/VERIFICATION_SUMMARY.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "schema/ucf-v1.0.schema.json",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "specification/FIELD_REFERENCE.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "specification/PROGRESS_CALCULATION.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "specification/SECURITY_REQUIREMENTS.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "specification/UCF-1.0.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "specification/VALIDATION_RULES.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "specification/VERSIONING_POLICY.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "tests/__init__.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/common.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/expected_results.json",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/bad-icon.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/bad-language.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/bad-url.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/blank-title.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/bom.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/completion-required.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/credential-url.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/duplicate-item.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/duplicate-nested.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/duplicate-root.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/duplicate-section.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/empty-items.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/inconsistent-time.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-calendar.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-json.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-priority.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-status.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-utf8.base64",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/invalid-uuid.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/missing-run.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/missing-timezone.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/missing-title.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/na-permission.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/na-reason.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/namespace.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/newline-identifier.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/nonstandard-constant.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/null-optional.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/numeric-version.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/pending-completion.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/surrogate.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/template-with-run.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/trailing-content.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unknown-item.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unknown-root.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unknown-section.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unknown-state.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unsafe-integer.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/unsupported-version.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/invalid/wrong-format.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/resource_evidence.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_cli.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_errors.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_parser.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_progress.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_resource_limits.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_review_regressions.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_roundtrip.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_schema.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_security.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/test_semantics.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/valid/all-not-applicable.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tests/valid/fully-populated-template.checklist",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/DEPENDENCIES.md",
+      "material_license": "CC-BY-4.0",
+      "embedded_snippet_exception": "MIT for reusable software/JSON/schema/example snippets; not surrounding prose or natural-language prompts"
+    },
+    {
+      "path": "tools/__init__.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/check.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/errors.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/parser.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/profiles.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/progress.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/requirements.txt",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/semantic_validator.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/serializer.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    },
+    {
+      "path": "tools/validate.py",
+      "material_license": "MIT",
+      "embedded_snippet_exception": null
+    }
+  ],
+  "precedence": "Applicable third-party terms take precedence; MIT reusable software/JSON/schema/example snippets are an exception to the surrounding CC BY 4.0 documentation default. Canonical license texts are legal-text carriers, not project-authored material."
+}

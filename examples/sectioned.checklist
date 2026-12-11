@@ -1,0 +1,52 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "template",
+  "id": "aa336c43-e904-4220-95cc-e86b068f193e",
+  "title": "Rental Property Walkthrough",
+  "items": [
+    {
+      "id": "keys",
+      "title": "Count the supplied keys",
+      "sectionId": "entrance"
+    },
+    {
+      "id": "windows",
+      "title": "Check that windows open and close",
+      "sectionId": "rooms"
+    },
+    {
+      "id": "locks",
+      "title": "Check entrance locks",
+      "sectionId": "entrance"
+    },
+    {
+      "id": "summary",
+      "title": "Record follow-up actions"
+    }
+  ],
+  "description": "Record a visual inspection before use. Follow the applicable operating procedure.",
+  "category": "Equipment",
+  "language": "en",
+  "icon": "clipboard-check",
+  "author": "Example inspection team",
+  "tags": [
+    "equipment",
+    "pre-use"
+  ],
+  "warning": "This example is not a safety or compliance assessment.",
+  "sections": [
+    {
+      "id": "entrance",
+      "title": "Entrance"
+    },
+    {
+      "id": "rooms",
+      "title": "Rooms"
+    },
+    {
+      "id": "optional",
+      "title": "Optional storage"
+    }
+  ]
+}

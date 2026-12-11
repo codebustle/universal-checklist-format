@@ -1,0 +1,65 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "template",
+  "id": "ee856883-1f81-4d64-8068-147a2202e507",
+  "title": "Equipment Inspection",
+  "items": [
+    {
+      "id": "guard",
+      "title": "Check that the protective guard is secure",
+      "instructions": "Inspect from a safe position.\nDo not remove the guard while equipment is energized.",
+      "references": [
+        {
+          "label": "Applicable equipment operating manual"
+        },
+        {
+          "label": "Example documentation placeholder",
+          "url": "https://example.org/manual"
+        }
+      ],
+      "priority": "critical",
+      "warning": "Do not operate equipment with a missing or damaged guard.",
+      "sectionId": "equipment"
+    },
+    {
+      "id": "cable",
+      "title": "Inspect the power cable",
+      "instructions": "Look for exposed conductors and damaged insulation.",
+      "priority": "high",
+      "sectionId": "equipment"
+    },
+    {
+      "id": "battery",
+      "title": "Check the spare battery condition",
+      "allowNotApplicable": true,
+      "sectionId": "equipment"
+    }
+  ],
+  "description": "Record a visual inspection before use. Follow the applicable operating procedure.",
+  "category": "Equipment",
+  "language": "en",
+  "icon": "clipboard-check",
+  "author": "Example inspection team",
+  "tags": [
+    "equipment",
+    "pre-use"
+  ],
+  "warning": "Isolate equipment before any inspection requiring access to hazardous parts.",
+  "sections": [
+    {
+      "id": "equipment",
+      "title": "Equipment"
+    },
+    {
+      "id": "empty",
+      "title": "Optional scope"
+    }
+  ],
+  "extensions": {
+    "com.example.inspection": {
+      "department": "deck",
+      "version": 1
+    }
+  }
+}

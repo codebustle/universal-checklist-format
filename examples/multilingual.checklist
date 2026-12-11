@@ -1,0 +1,39 @@
+{
+  "format": "UCF",
+  "version": "1.0",
+  "kind": "template",
+  "id": "b6b8d8dd-1f62-48fa-b01c-cb090f8ac955",
+  "title": "Travel preparation / Подготовка",
+  "items": [
+    {
+      "id": "en",
+      "title": "Pack passports 🧳",
+      "instructions": "Check the names.\nKeep documents accessible."
+    },
+    {
+      "id": "ru",
+      "title": "Проверить билеты"
+    },
+    {
+      "id": "uk",
+      "title": "Підготувати аптечку"
+    },
+    {
+      "id": "zh",
+      "title": "检查行李"
+    },
+    {
+      "id": "ja",
+      "title": "充電器を用意する"
+    },
+    {
+      "id": "ar",
+      "title": "تحقق من الوثائق"
+    },
+    {
+      "id": "accent",
+      "title": "Préparer le café — café"
+    }
+  ],
+  "language": "en-GB"
+}
