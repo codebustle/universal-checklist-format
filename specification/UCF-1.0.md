@@ -1,5 +1,5 @@
 # Universal Checklist Format 1.0
-Status: Accepted specification for UCF 1.0. Release status and date are designated separately.
+Status: Stable specification for UCF 1.0.
 
 AI generates.  
 App renders.  

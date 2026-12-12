@@ -10,8 +10,8 @@ findings below. The architecture, validation profiles, documented limits and
 licensing are established for UCF v1.0.
 
 Each result applies to its recorded source revision, execution environment and
-scope. Later documentation or schema-comment-only updates are not represented as
-new independent executions or as verification of an unexecuted public commit.
+scope. Later revisions are not represented as new independent executions; CI
+evidence remains bound to its recorded commit.
 
 ## Evidence categories
 
@@ -72,8 +72,18 @@ CI, and its private merge passed the same 12-job automatic matrix.
 
 This establishes the recorded hosted environments, not every operating system,
 architecture or future runner image. macOS Arm64 and target-device benchmarks are
-not established by the macOS 15 Intel results. CI for a future public distribution
-has not yet occurred.
+not established by the macOS 15 Intel results.
+
+The initial PRIVATE distribution snapshot `1ce6aef55762af1201602b54d7dad7e1945ab1a5`
+(root commit, tree `5e84e0298b4872e968f02556b0c3e9ec36d380b4`) passed automatic
+push CI on 2026-12-11: run `48795308867`, attempt 1, all 12 matrix jobs and
+168 API-reported steps successful. API step success is not a test-method count.
+Original logs report 74 tests and OK per job, with no unittest skips: 888
+test-method executions across the matrix, not 888 distinct tests. Structured
+resource records provide capped/RSS measurements on Linux only; Windows/macOS
+records have no RSS and a null cap, not skipped tests. These results apply to the initial
+snapshot only. Later tracked revisions require normal CI for their exact commit.
+CI results alone do not establish publication or live public URL availability.
 
 The public-distribution completeness method was adapted to check the selected
 111-file inventory, applicable public deliverables, licensing coverage and the

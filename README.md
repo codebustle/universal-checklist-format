@@ -8,6 +8,8 @@ Universal Checklist Format (UCF) is an open, platform-neutral file format for mo
 
 *Simplicity by design.*
 
+UCF 1.0 Stable defines the format described by this specification and its reference materials.
+
 Each `.checklist` file is one UTF-8 JSON object. Write it by hand, export it from your own software, or generate it with an AI tool of your choice. Compatible apps can read and write the files offline.
 
 [Specification](specification/UCF-1.0.md) · [JSON Schema](schema/ucf-v1.0.schema.json) · [AI prompt](ai/GENERATION_PROMPT.md) · [Integration guide](integration/IMPLEMENTATION_GUIDE.md)
@@ -69,11 +71,11 @@ Full validation combines bounded, strict JSON parsing, explicit format and versi
 
 A UCF 1.0 file declares `"version": "1.0"` as a string. Reject unsupported versions explicitly and consult the [versioning policy](specification/VERSIONING_POLICY.md) when adding support for further versions.
 
-The schema's canonical `$id` is `https://github.com/codebustle/universal-checklist-format/blob/main/schema/ucf-v1.0.schema.json`. It identifies the schema; the GitHub HTML view is not a raw JSON download endpoint. The reference validator loads the bundled `schema/ucf-v1.0.schema.json` locally and does not retrieve remote schemas. The planned raw JSON download URL is `https://raw.githubusercontent.com/codebustle/universal-checklist-format/main/schema/ucf-v1.0.schema.json`; its live availability has not yet been verified.
+The schema's canonical `$id` is `https://github.com/codebustle/universal-checklist-format/blob/main/schema/ucf-v1.0.schema.json`. It identifies the schema; the GitHub HTML view is not a raw JSON download endpoint. The reference validator loads the bundled `schema/ucf-v1.0.schema.json` locally and does not retrieve remote schemas. The raw JSON retrieval address is `https://raw.githubusercontent.com/codebustle/universal-checklist-format/main/schema/ucf-v1.0.schema.json`. The retrieval address and canonical identifier serve different purposes; offline validation uses the bundled schema, not a network request.
 
 ## Verification
 
-All 74 test methods passed locally on the standalone distribution. The [verification summary](reports/VERIFICATION_SUMMARY.md) documents that run, the earlier independent functional and resource assessments, and CI on the development source. Verification of output from external AI providers, independent two-way interoperability, and native or web clients remains open.
+All 74 test methods passed locally on the standalone distribution. The initial private distribution snapshot `1ce6aef55762af1201602b54d7dad7e1945ab1a5` subsequently passed its 12-job automatic CI matrix on Linux, Windows and macOS Intel with Python 3.11–3.14 (run `48795308867`, attempt 1). Those CI results apply only to that snapshot; later tracked edits require CI for their exact commit. The [verification summary](reports/VERIFICATION_SUMMARY.md) distinguishes those records from the earlier independent functional and resource assessments. Verification of output from external AI providers, independent two-way interoperability, and native or web clients remains open.
 
 ## Contributing and licensing
 

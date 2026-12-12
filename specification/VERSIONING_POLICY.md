@@ -1,5 +1,7 @@
 # Versioning policy — normative
 
+Release metadata: format version 1.0; release designation Stable. Format versioning is independent of publication dates and repository revision identifiers.
+
 # 26. VERSIONING POLICY
 
 Separate format versioning from application versioning.

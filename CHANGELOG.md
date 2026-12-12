@@ -1,8 +1,10 @@
 # Changelog
 
-## 1.0 — Unreleased
+## 1.0
 
-Changes prepared for the first public release of Universal Checklist Format.
+Universal Checklist Format v1.0 Stable.
+
+The initial private distribution snapshot `1ce6aef55762af1201602b54d7dad7e1945ab1a5` passed its 12-job automatic CI matrix (run `48795308867`, attempt 1). Subsequent tracked edits require CI on the resulting commit.
 
 - Defines `.checklist` as UTF-8 JSON with reusable Templates and self-contained Runs. Simple and Advanced presentations share one data model.
 - Includes the Draft 2020-12 JSON Schema and Python reference tools for strict parsing, full validation, serialization, and progress calculation.
